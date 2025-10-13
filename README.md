@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Peter</h1>
+<h1 align="center">Hi, I'm Peter 👋</h1>
 <h3 align="center">Biomedical and Health Informatics Researcher with Data Science Specialization</h3>
 
 - 🌱 I’m currently learning **1) AWS Cloud Practitioner Essentials, 2) AWS Certified AI Practitioner**
